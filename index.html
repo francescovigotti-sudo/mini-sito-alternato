@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Sito - Media Alternato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="media-container">
+            <img id="image1" class="media active" src="https://via.placeholder.com/600x400?text=Immagine+1" alt="Immagine 1">
+            <img id="image2" class="media" src="https://via.placeholder.com/600x400?text=Immagine+2" alt="Immagine 2">
+            <video id="video1" class="media" width="600" height="400" controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Il tuo browser non supporta il video.
+            </video>
+        </div>
+        
+        <div class="controls">
+            <button id="prevBtn" class="btn">← Precedente</button>
+            <button id="nextBtn" class="btn">Successivo →</button>
+            <button id="autoPlayBtn" class="btn btn-primary">Avvia Auto Play</button>
+        </div>
+
+        <div class="indicators">
+            <span class="dot" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+        </div>
+
+        <h1>Media Gallery in Loop</h1>
+        <p id="counter">Elemento 1 di 3</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
